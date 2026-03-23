@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About us</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+
+       /* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+         #navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+       /* div nav{
+         position: fixed;
+       } */
+        .call{
+            color: limegreen;
+        }
+        i{
+            font-size: 25px;
+            color: limegreen;
+        }
+
+        .hero-section {
+    height: 400px;
+    background: url('blur.webp') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay to make text readable */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Large faded background text */
+.brand-bg-text {
+    position: absolute;
+    font-size: 180px;
+    font-weight: bold;
+    opacity: 0.2;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Center Content */
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: serif; /* Matches the "Food" typography */
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero-content span {
+    color: #84b570;
+}
+
+        /* Base styles */
+body {
+  font-family: 'Georgia', serif; /* Using a serif font to match the image */
+  line-height: 1.6;
+  color: #555;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: center; /* Vertically centers text next to image */
+  gap: 40px; /* Space between image and text */
+}
+
+/* Image styling */
+.image-box {
+  flex: 1; /* Takes up 50% width */
+}
+
+.image-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Text styling */
+.content-box {
+  flex: 1; /* Takes up 50% width */
+}
+
+h2 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-top: 0;
+  font-weight: normal;
+}
+
+p {
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+/* Responsive: Stack vertically on mobile */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+body {
+            font-family: 'Georgia', serif; /* Matching the serif font style */
+            background-color: #ffffff;
+            margin: 50px;
+            color: #333;
+        }
+
+        h2 {
+            font-weight: normal;
+            font-size: 28px;
+            margin-bottom: 40px;
+            margin-left: 10px;
+        }
+
+        .team-container {
+            display: flex;
+            gap: 20px; /* Space between the images */
+            align-items: flex-start;
+        }
+
+        .member-card {
+            width: 250px; /* Adjust size to fit your needs */
+        }
+
+        .member-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+            /* Using grayscale filter to match the image style */
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+
+        /* Optional: adds color back on hover */
+        .member-card img:hover {
+            filter: grayscale(0%);
+        }
+
+
+        footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+        </div>
+
+        <section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1>About Us </h1>
+                <p>🏠 Home :: <span>About Us</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+  <div class="container">
+    <div class="image-box">
+      <img src="About_us_1.jpg" alt="Pooja and Simran at Two Good Cafe">
+    </div>
+    
+    <div class="content-box">
+      <h2>About The Two Good Sisters</h2>
+      <p>The Two Good (food | art | studio) owes its name to the Two Good sisters - Pooja and Simran who co-founded this out-of-the-box warm, happy place in the heart of Pune.</p>
+      <p>Two Good (food | art | studio) is the labour of love, passion, and the quest to build something that becomes the hub of creativity, artistic expression, Yogic practices, gastronomical experience, and friendships.</p>
+    </div>
+  </div>
+</section>
+
+<h2>Team Member</h2>
+
+    <div class="team-container">
+        <!-- First Member -->
+        <div class="member-card">
+            <img src="About_us_2.jpg" alt="Team Member 1">
+        </div>
+
+        <!-- Second Member -->
+        <div class="member-card">
+            <img src="About_us_3.jpg" alt="Team Member 2">
+        </div>
+    </div>
+
+
+    <footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>

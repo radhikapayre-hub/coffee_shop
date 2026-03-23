@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+
+       /* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+         #navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+       /* div nav{
+         position: fixed;
+       } */
+        .call{
+            color: limegreen;
+        }
+        i{
+            font-size: 25px;
+            color: limegreen;
+        }
+
+        .hero-section {
+    height: 400px;
+    background: url('blur.webp') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay to make text readable */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Large faded background text */
+.brand-bg-text {
+    position: absolute;
+    font-size: 180px;
+    font-weight: bold;
+    opacity: 0.2;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Center Content */
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: serif; /* Matches the "Food" typography */
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero-content span {
+    color: #84b570;
+}
+
+        * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Georgia', serif; /* Using a serif font to match the image style */
+    line-height: 1.6;
+    color: #555;
+    background-color: #fff;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Image Styling */
+.image-content {
+    flex: 1;
+}
+
+.image-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Text Styling */
+.text-content {
+    flex: 1.5;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* List Styling */
+.amenities-list {
+    list-style: none;
+}
+
+.amenities-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+/* Custom Bullet Point */
+.amenities-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #888;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    
+    h1 {
+        font-size: 2.2rem;
+    }
+}
+
+/* Container: Sets the side-by-side layout */
+.image-gallery {
+  display: flex;
+  justify-content: center; /* Centers the row */
+  gap: 20px;               /* Space between images */
+  padding: 20px;
+  flex-wrap: wrap;         /* Allows stacking on small screens */
+}
+
+/* Individual Item: Controls the size */
+.gallery-item {
+  flex: 1;                 /* Makes them equal width */
+  min-width: 250px;        /* Prevents them from getting too thin */
+  max-width: 400px;
+}
+
+/* Images: Ensures they fill the container properly */
+.gallery-item img {
+  width: 100%;
+  height: auto;            /* Keeps original proportions */
+  display: block;
+  border-radius: 8px;      /* Optional: rounds the corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds depth */
+}
+
+/* Mobile Responsive: Stacks images on small phones */
+@media (max-width: 600px) {
+  .image-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* Container: Sets the side-by-side layout */
+.image-gallery {
+  display: flex;
+  justify-content: center; /* Centers the row */
+  gap: 20px;               /* Space between images */
+  padding: 20px;
+  flex-wrap: wrap;         /* Allows stacking on small screens */
+}
+
+/* Individual Item: Controls the size */
+.gallery-item {
+  flex: 1;                 /* Makes them equal width */
+  min-width: 250px;        /* Prevents them from getting too thin */
+  max-width: 400px;
+}
+
+/* Images: Ensures they fill the container properly */
+.gallery-item img {
+  width: 100%;
+  height: auto;            /* Keeps original proportions */
+  display: block;
+  border-radius: 8px;      /* Optional: rounds the corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds depth */
+}
+
+/* Mobile Responsive: Stacks images on small phones */
+@media (max-width: 600px) {
+  .image-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+        footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+        </div>
+
+        <section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1>Studio</h1>
+                <p>🏠 Home :: <span>Studio</span></p>
+            </div>
+        </div>
+    </section>
+
+<section class="studio-section">
+    <div class="container">
+        <!-- Left Side: Image -->
+        <div class="image-content">
+            <img src="Studio_1.avif" alt="Yoga Studio Session">
+        </div>
+
+        <!-- Right Side: Text -->
+        <div class="text-content">
+            <h1>Studio</h1>
+            <p>The Two Good Studio is a handcrafted, modern, and exquisite studio. Everything from the light fixtures to the floor-length mirrors has been curated carefully to set the tone for creativity, serenity, and freedom.</p>
+            
+            <p>Our studio is perfectly equipped for conducting theatre, dance, yoga, and music workshops. It is also growing into a location of choice for artists to shoot their original content.</p>
+
+            <p>We believe that art and artistic pursuits must be encouraged and nurtured. And with that being our vision, Two Good Studio is happy to host yoga practitioners, dancers, actors, artists, and musicians alike.</p>
+
+            <h3>Our Studio Space is fully equipped with —</h3>
+            
+            <ul class="amenities-list">
+                <li>Area — 200 sq ft</li>
+                <li>Air Conditioning</li>
+                <li>Music System with a Bluetooth enabled amp, Two Speakers</li>
+                <li>Ring Light</li>
+                <li>Black Out Curtains</li>
+                <li>Foldable, portable chairs and tables</li>
+                <li>Grand windows that let natural night do the magic</li>
+                <li>Wi-Fi</li>
+                <li>Wooden Flooring</li>
+                <li>Full Length Mirrors on two walls</li>
+                <li>Yoga & training props</li>
+                <li>Adjustable track lights</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<div class="image-gallery">
+  <div class="gallery-item">
+    <img src="Studio_2.webp" alt="Art Workshop">
+  </div>
+  <div class="gallery-item">
+    <img src="Studio_3.webp" alt="Music Session">
+  </div>
+  <div class="gallery-item">
+    <img src="Studio_4.jpg" alt="Painting Class">
+  </div>
+</div>
+
+<div class="image-gallery">
+  <div class="gallery-item">
+    <img src="Studio_5.webp" alt="Art Workshop">
+  </div>
+  <div class="gallery-item">
+    <img src="Studio_6.webp" alt="Music Session">
+  </div>
+  <div class="gallery-item">
+    <img src="Studio_7.webp" alt="Painting Class">
+  </div>
+</div>
+
+
+    <footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>

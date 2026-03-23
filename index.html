@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Good - Home</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+/* Navbar */
+#navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+
+       
+
+/* Hero Section */
+.hero {
+    height: 500px;
+    background: url('Home_1.avif') no-repeat center/cover;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.two-good-section {
+  font-family: 'Arial', sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Cards Layout */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.card {
+  flex: 1;
+  border: 1px solid #eee;
+  padding: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+}
+
+.card img {
+  max-height: 40px;
+  margin-bottom: 20px;
+}
+
+.order-btn {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Review Card Specifics */
+.review-card {
+  text-align: left;
+  align-items: flex-start;
+}
+
+.google-header {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.review-title { margin: 0; font-size: 12px; color: #777; }
+.score { font-size: 20px; font-weight: bold; color: #333; }
+.stars { color: #fbbc05; }
+.review-count { font-size: 11px; margin: 0; color: #999; }
+.provider { font-size: 10px; color: #ccc; margin-top: 10px; }
+
+/* Text Section */
+.content-text p {
+  margin-bottom: 20px;
+  font-size: 15px;
+  text-align: justify;
+}
+
+.content-text strong {
+  color: #333;
+}
+
+
+
+
+.container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 80px 10%;
+        gap: 40px;
+    }
+
+    .left {
+        flex: 1;
+    }
+
+    .right {
+        flex: 1;
+        text-align: center;
+    }
+
+    .about {
+        color: #6a8f6b;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        font-family: Georgia, serif;
+        font-size: 42px;
+        font-weight: normal;
+        margin: 10px 0;
+    }
+
+    h1 span {
+        font-size: 28px;
+        color: #555;
+    }
+
+    p {
+        color: #777;
+        line-height: 1.6;
+        max-width: 500px;
+    }
+
+    .more {
+        display: inline-block;
+        margin-top: 15px;
+        color: #6a8f6b;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .features {
+        display: flex;
+        gap: 40px;
+        margin-top: 40px;
+    }
+
+    .feature {
+        text-align: center;
+        font-size: 14px;
+        color: #555;
+    }
+
+    .feature i {
+        font-size: 24px;
+        display: block;
+        margin-bottom: 8px;
+        color: #6a8f6b;
+    }
+
+    .right img {
+        width: 100%;
+        max-width: 450px;
+        border-radius: 6px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .features {
+            justify-content: center;
+        }
+    }
+
+    footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+    </nav>
+</header>
+
+<section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1></h1>
+                <p> <span></span></p>
+            </div>
+        </div>
+    </section>
+
+
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="overlay">
+        <h1>Welcome to Two Good</h1>
+        <p>Food | Art | Studio</p>
+    </div>
+</section>
+
+
+
+    <section class="two-good-section">
+  <!-- Top Cards Container -->
+  <div class="cards-container">
+    <div class="card">
+      <img src="swiggy.png" alt="Swiggy">
+      <a href="https://www.swiggy.com/" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="card">
+      <img src="zomato.webp" alt="Zomato">
+      <a href="https://www.zomato.com/" class="order-btn">Order Now</a>
+    </div>
+
+    <div class="card review-card">
+      <div class="google-header">
+        <img src="google.avif" alt="G">
+        <div>
+          <p class="review-title">Google Reviews</p>
+          <div class="rating">
+            <span class="score">4.4</span>
+            <span class="stars">★★★★★</span>
+          </div>
+          <p class="review-count">780 reviews</p>
+        </div>
+      </div>
+      <p class="provider">Provided by review-widget.net</p>
+    </div>
+  </div>
+
+  <!-- Content Section -->
+  <div class="content-text">
+    <p>An ancestral home in Aundh, where three generations loved, laughed, and flourished has transformed into the vibrant <strong>Two Good (food | art | studio)</strong>. This proudly female-led establishment is a multi-activity space.</p>
+    
+    <p>The three elements that make Two Good a must-visit experience are the Food, Art, and the Studio. The cafe is an amalgam of creativity, movement, and the love of food.</p>
+    
+    <p>We offer a platter full of delicacies that are filling for both the tummy and the soul. We offer an exclusive art space where artists are free to express their creativity and impart lessons to others. We bring to you a fully equipped studio space where you can conduct Yoga, dance, acting, and corporate training sessions.</p>
+  </div>
+</section>
+
+
+
+
+
+<div class="container">
+    
+    <!-- Left Content -->
+    <div class="left">
+        <div class="about">— About Cafe</div>
+
+        <h1>
+            Welcome To Two Good <br>
+            <span>(food | art | studio)</span>
+        </h1>
+
+        <p>
+            The Two Good (food | art | studio) owes its name to the Two Good sisters -
+            Pooja and Simran who co-founded this out of the box warm, happy place
+            in the heart of Pune.
+        </p>
+
+        <a href="About_us.html" class="more">More About →</a>
+
+        <div class="features">
+            <div class="feature">
+                <i>⏱</i>
+                Best Food In Town
+            </div>
+
+            <div class="feature">
+                <i>✨</i>
+                Best Artist Collaborations
+            </div>
+
+            <div class="feature">
+                <i>🏅</i>
+                Best Performers & Fitness Instructors
+            </div>
+        </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="right">
+        <img src="Home_2.jpg" alt="Cafe Image">
+    </div>
+
+</div>
+
+<footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+</body>
+</html>

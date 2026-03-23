@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+
+       /* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+         #navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+       /* div nav{
+         position: fixed;
+       } */
+        .call{
+            color: limegreen;
+        }
+        i{
+            font-size: 25px;
+            color: limegreen;
+        }
+
+        .hero-section {
+    height: 400px;
+    background: url('blur.webp') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay to make text readable */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Large faded background text */
+.brand-bg-text {
+    position: absolute;
+    font-size: 180px;
+    font-weight: bold;
+    opacity: 0.2;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Center Content */
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: serif; /* Matches the "Food" typography */
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero-content span {
+    color: #84b570;
+}
+
+        /* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 50px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Info Boxes Styling */
+.info-wrapper {
+    display: flex;
+    gap: 20px;
+    flex: 2;
+    min-width: 300px;
+}
+
+.info-box {
+    background-color: #69b964; /* Matching the green in the image */
+    color: white;
+    padding: 30px;
+    flex: 1;
+    min-height: 250px;
+}
+
+.info-box h3 {
+    margin-top: 0;
+    font-weight: 400;
+    font-size: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+}
+
+.info-box p, .contact-item {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+/* Form Styling */
+.form-box {
+    background-color: white;
+    padding: 30px;
+    flex: 1;
+    min-width: 300px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.form-box h3 {
+    font-family: serif;
+    font-style: italic;
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    background-color: #fafafa;
+    box-sizing: border-box;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #69b964;
+}
+
+.submit-btn {
+    background-color: #69b964;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #58a054;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .info-wrapper {
+        flex-direction: column;
+    }
+}
+
+
+        footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+        </div>
+
+        <section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>🏠 Home :: <span>Contact Us</span></p>
+            </div>
+        </div>
+    </section>
+
+
+<section class="contact-section">
+    <div class="container">
+        
+        <!-- Left Info Boxes -->
+        <div class="info-wrapper">
+            <div class="info-box">
+                <h3>Main Branch</h3>
+                <p>A4 Gaikwad Heights, Seasons Road,<br> 
+                   Aundh Pune, Maharashtra,<br> 
+                   India 411007</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Quick Contact</h3>
+                <div class="contact-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>+91 9922416484 <br> +91 7262002220</span>
+                </div>
+                <div class="contact-item">
+                    <i class="far fa-envelope"></i>
+                    <span>twogoodpune@gmail.com</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Form -->
+        <div class="form-box">
+            <h3>Write To Us</h3>
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="tel" placeholder="Phone" required>
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Tell us about your business" rows="5"></textarea>
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+
+    <section>
+        <div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7564.885880129378!2d73.804742!3d18.554059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bfb916eaec55%3A0xf12645caabaf3eee!2sTwo%20Good%20(food%20%7C%20art%20%7C%20studio)!5e0!3m2!1sen!2sin!4v1773486370250!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>

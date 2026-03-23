@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+  
+        /* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+        
+       
+         #navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+       /* div nav{
+         position: fixed;
+       } */
+        .call{
+            color: limegreen;
+        }
+        i{
+            font-size: 25px;
+            color: limegreen;
+        }
+
+        .hero-section {
+    height: 400px;
+    background: url('blur.webp') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay to make text readable */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Large faded background text */
+.brand-bg-text {
+    position: absolute;
+    font-size: 180px;
+    font-weight: bold;
+    opacity: 0.2;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Center Content */
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: serif; /* Matches the "Food" typography */
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero-content span {
+    color: #84b570;
+}
+
+        body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 50px;
+    color: #333;
+}
+        
+
+.container {
+    display: flex;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+/* Image Styling */
+.image-container {
+    flex: 1;
+    position: relative;
+}
+
+.image-container img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+.brand-logo {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #2d3436;
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Typography Styling */
+.content-container {
+    flex: 1.5;
+}
+
+h1 {
+    font-family: 'serif'; /* Closest to the image's "Food" heading */
+    font-size: 2.5rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Responsive for Mobile */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
+.gallery-container {
+  display: flex;
+  gap: 20px;
+  background-color: #fff;
+  padding: 20px;
+  justify-content: center;
+}
+
+.food-card {
+  position: relative;
+  flex: 1;
+  max-width: 350px; /* Adjust based on your preference */
+  overflow: hidden;
+}
+
+.food-card img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 5; /* Matches the vertical feel of the photos */
+}
+
+.logo-overlay {
+  position: absolute;
+  bottom: 20px;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 15px;
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  text-align: right;
+  line-height: 1;
+}
+
+.logo-overlay small {
+  display: block;
+  font-size: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* Responsive: Stack them on small screens */
+@media (max-width: 768px) {
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+.gallery-container {
+  display: flex;
+  gap: 20px;
+  background-color: #fff;
+  padding: 20px;
+  justify-content: center;
+}
+
+.food-card {
+  position: relative;
+  flex: 1;
+  max-width: 350px; /* Adjust based on your preference */
+  overflow: hidden;
+}
+
+.food-card img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 5; /* Matches the vertical feel of the photos */
+}
+
+.logo-overlay {
+  position: absolute;
+  bottom: 20px;
+  right: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 8px 15px;
+  font-family: sans-serif;
+  font-size: 1.2rem;
+  text-align: right;
+  line-height: 1;
+}
+
+.logo-overlay small {
+  display: block;
+  font-size: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* Responsive: Stack them on small screens */
+@media (max-width: 768px) {
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+
+
+        footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+
+    </style>
+
+</head>
+<body>
+    
+    <!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+
+
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+        </div>
+
+        <section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1>Food</h1>
+                <p>🏠 Home :: <span>Food</span></p>
+            </div>
+        </div>
+    </section>
+
+    <section class="food-section">
+    <div class="container">
+        <!-- Left: Image Section -->
+        <div class="image-container">
+            <img src="Food_1.webp" alt="Two Good Food Platter">
+            <div class="brand-logo">
+                <span class="logo-text">two good</span>
+            </div>
+        </div>
+
+        <!-- Right: Content Section -->
+        <div class="content-container">
+            <h1>Food</h1>
+            <p>The soul of Two Good is its spectacular food. The menu is an eclectic mix of Indian, Italian, South Asian, and Continental that has been curated by the Two Good sisters with a renowned celebrity chef Aditi Limaye Kamat from Mumbai.</p>
+            
+            <p>You will find the recipes to be delightfully unique and full of sumptuous surprises. Whether you are looking for a slice of pizza to share with friends, a hot bowl of soup on a winter night, or some fresh out-of-the-world salads to stay on diet — we have it all, albeit with an unexpectedly beautiful Two Good twist.</p>
+            
+            <p>We are an all-day cozy cafe with a refreshingly new menu for our guests. We offer delivery through Zomato and Swiggy. Two Good's food can take you on a trip around the world while letting you soak in a bit of nostalgia.</p>
+        </div>
+    </div>
+</section>
+
+
+<div class="gallery-container">
+  <!-- Card 1 -->
+  <div class="food-card">
+    <img src="Food_2.webp" alt="Pizza">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="food-card">
+    <img src="Food_3.jpg" alt="Burger">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="food-card">
+    <img src="Food_4.jpg" alt="Pasta">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+</div>
+
+<div class="gallery-container">
+  <!-- Card 1 -->
+  <div class="food-card">
+    <img src="Food_5.webp" alt="Appetizers">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="food-card">
+    <img src="Food_6.jpg" alt="Burger and Fries">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="food-card">
+    <img src="Food_7.webp" alt="Omelette">
+    <div class="logo-overlay">two good <small>food | art | studio</small></div>
+  </div>
+</div>
+
+
+
+
+
+    <footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>

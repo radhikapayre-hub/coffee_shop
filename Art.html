@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art</title>
+    <style>
+        *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       }
+
+       /* Top Bar */
+.top-bar {
+    background: #1e2d24;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 20px;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.contact h3 {
+    color: green;
+}
+
+.logo .circle {
+    width: 80px;
+    height: 80px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: lowercase;
+}
+
+/* Button */
+.menu-btn button {
+    padding: 10px 20px;
+    border: 2px solid green;
+    background: transparent;
+    color: green;
+    cursor: pointer;
+    border-radius: 20px;
+}
+         #navbar{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+         position: relative;
+       }
+       /* header{
+        position: relative;
+       } */
+       div a{
+        margin: 20px;
+        text-decoration: none;
+        color: black;
+        font-size: 25px;
+       
+       }
+       a:hover{
+        color: limegreen;
+       }
+       /* div nav{
+         position: fixed;
+       } */
+        .call{
+            color: limegreen;
+        }
+        i{
+            font-size: 25px;
+            color: limegreen;
+        }
+
+        .hero-section {
+    height: 400px;
+    background: url('blur.webp') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* Dark overlay to make text readable */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Large faded background text */
+.brand-bg-text {
+    position: absolute;
+    font-size: 180px;
+    font-weight: bold;
+    opacity: 0.2;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+/* Center Content */
+.hero-content {
+    text-align: center;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-family: serif; /* Matches the "Food" typography */
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.hero-content span {
+    color: #84b570;
+}
+
+        .art-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.art-image {
+    flex: 1;
+}
+
+.art-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.art-content {
+    flex: 1.5;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.features-list {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.features-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+}
+
+/* Creating the green bullet points */
+.features-list li::before {
+    content: "•";
+    color: #8bc34a; /* Light green color */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .art-container {
+        flex-direction: column;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Container: Sets the side-by-side layout */
+.image-gallery {
+  display: flex;
+  justify-content: center; /* Centers the row */
+  gap: 20px;               /* Space between images */
+  padding: 20px;
+  flex-wrap: wrap;         /* Allows stacking on small screens */
+}
+
+/* Individual Item: Controls the size */
+.gallery-item {
+  flex: 1;                 /* Makes them equal width */
+  min-width: 250px;        /* Prevents them from getting too thin */
+  max-width: 400px;
+}
+
+/* Images: Ensures they fill the container properly */
+.gallery-item img {
+  width: 100%;
+  height: auto;            /* Keeps original proportions */
+  display: block;
+  border-radius: 8px;      /* Optional: rounds the corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds depth */
+}
+
+/* Mobile Responsive: Stacks images on small phones */
+@media (max-width: 600px) {
+  .image-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+/* Container: Sets the side-by-side layout */
+.image-gallery {
+  display: flex;
+  justify-content: center; /* Centers the row */
+  gap: 20px;               /* Space between images */
+  padding: 20px;
+  flex-wrap: wrap;         /* Allows stacking on small screens */
+}
+
+/* Individual Item: Controls the size */
+.gallery-item {
+  flex: 1;                 /* Makes them equal width */
+  min-width: 250px;        /* Prevents them from getting too thin */
+  max-width: 400px;
+}
+
+/* Images: Ensures they fill the container properly */
+.gallery-item img {
+  width: 100%;
+  height: auto;            /* Keeps original proportions */
+  display: block;
+  border-radius: 8px;      /* Optional: rounds the corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Optional: adds depth */
+}
+
+/* Mobile Responsive: Stacks images on small phones */
+@media (max-width: 600px) {
+  .image-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+
+        
+
+        footer{
+            height: 100px;
+            width: 100%;
+            background-color: black;
+        }
+         footer div span{
+            color: white;
+            
+            margin-left: 25px;
+            
+            
+        }
+    </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+<div class="top-bar">
+    <div class="left">
+        📍 A4 Gaikwad Heights, Aundh Pune
+    </div>
+    <div class="center">
+        ⏰ Mon-Fri: 10:30am - 10:30pm | Sat-Sun: 9:30am - 10:30pm
+    </div>
+    <div class="right">
+        ✉️ twogoodpune@gmail.com
+    </div>
+</div>
+
+<!-- Header -->
+<header>
+    <div class="header-container">
+        <div class="contact">
+            <p>Enquiries</p>
+            <h3>+91 99224 16484</h3>
+        </div>
+
+        <div class="logo">
+            <div class="circle">two good</div>
+        </div>
+
+        <div class="menu-btn">
+            <button>VIEW MENU</button>
+        </div>
+    </div>
+
+
+    <div id="navbar">
+            <nav>
+            <a href="index.html">Home</a>
+            <a href="Food.html">Food</a>
+            <a href="Art.html">Art</a>
+            <a href="Studio.html">Studio</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About_us.html">About Us</a>
+            <a href="Contact_us.html">Contact Us</a>
+        </nav>
+        </div>
+
+        <section class="hero-section">
+        <div class="hero-overlay">
+            <h1 class="brand-bg-text"></h1>
+            <div class="hero-content">
+                <h1>Art</h1>
+                <p>🏠 Home :: <span>Art</span></p>
+            </div>
+        </div>
+    </section>
+
+        <section class="art-container">
+    <div class="art-image">
+        <!-- Replace with your actual image path -->
+        <img src="Art_1.webp" alt="Art Workshop at Two Good">
+    </div>
+
+    <div class="art-content">
+        <h1>Art</h1>
+        <p>Two Good's upper floor is dedicated to Art. It is a slice of heaven where artists can showcase, practice, and teach their art to everyone. The art space has a modern design coupled with minimalist decor. It has the perfect infrastructure to exhibit paintings, photographs, pottery, and even sculptures.</p>
+        
+        <p><strong>Our Art Space is fully equipped with -</strong></p>
+        
+        <ul class="features-list">
+            <li>Area - 120 sq ft</li>
+            <li>Ceiling mounted Projector</li>
+            <li>Art Display Provisions (Any size / any weight)</li>
+            <li>Music System with a Bluetooth enabled amp. Two Speakers</li>
+            <li>Ring Light</li>
+            <li>Black Out Curtains</li>
+            <li>Foldable, portable chairs and tables</li>
+            <li>Grand windows that let natural night do the magic</li>
+            <li>Wi Fi</li>
+            <li>Adjustable track lights</li>
+        </ul>
+
+        <p>It was designed with the intention to champion art and artistic endeavors. Two Good's art space is not limited to just exhibitions. We also host workshops for our patrons. It can be booked for intimate events as well as large gatherings.</p>
+        
+        <p>The art space is a clean canvas and we let our artists decide what they want it to be. They are the stars, the heroes and Two Good's Art space is the sidekick!</p>
+    </div>
+</section>
+
+
+        
+<div class="image-gallery">
+  <div class="gallery-item">
+    <img src="Art_2.webp" alt="Art Workshop">
+  </div>
+  <div class="gallery-item">
+    <img src="Art_3.jpg" alt="Music Session">
+  </div>
+  <div class="gallery-item">
+    <img src="Art_4.webp" alt="Painting Class">
+  </div>
+</div>
+
+<div class="image-gallery">
+  <div class="gallery-item">
+    <img src="Art_5.jpg" alt="Art Workshop">
+  </div>
+  <div class="gallery-item">
+    <img src="Art_6.webp" alt="Music Session">
+  </div>
+  <div class="gallery-item">
+    <img src="Art_7.avif" alt="Painting Class">
+  </div>
+</div>
+
+    <footer>
+        <div>
+            <span id="Copyright">Copyright © 2021&nbsp;Two Good Sisters. All rights reserved.</span>
+        </div>
+    </footer>
+</body>
+</html>
